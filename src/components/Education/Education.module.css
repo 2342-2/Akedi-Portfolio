@@ -1,0 +1,87 @@
+@import "../../vars.css";
+
+.container {
+  margin: 80px 10%;
+  padding: 40px 0;
+  color: var(--color-text);
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+  letter-spacing: 1.5px;
+}
+
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  border-left: 3px solid var(--color-accent);
+  padding-left: 20px;
+}
+
+.item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+.icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  margin-top: 3px;
+}
+
+.dot {
+  width: 16px;
+  height: 16px;
+  background-color: var(--color-accent);
+  border-radius: 50%;
+  position: absolute;
+  left: -9px;
+  top: 5px;
+}
+
+.content {
+  padding-left: 15px;
+}
+
+.content h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 5px;
+}
+
+.school {
+  font-size: 16px;
+  color: #ccc;
+  margin-bottom: 5px;
+}
+
+.date {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .title {
+    font-size: 28px;
+  }
+
+  .content h3 {
+    font-size: 18px;
+  }
+
+  .school, .date {
+    font-size: 14px;
+  }
+
+  .timeline {
+    padding-left: 15px;
+  }
+}

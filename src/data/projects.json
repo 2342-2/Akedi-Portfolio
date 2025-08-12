@@ -1,0 +1,63 @@
+[
+    {
+    "title": "My Portfolio Website",
+    "imageSrc": "phead.png",
+    "description": "This is my Portfolio website showcasing ME!.",
+    "skills": ["React", "JavaScript", "HTML", "CSS" ],
+    "demo": "https://sonny-akedi-2342.netlify.app/",
+    "source": "https://www.github.com"
+    },
+  
+     {
+    "title": "Human Resource Employee distribution ",
+    "imageSrc": "page1.png",
+    "description": "A Data Analysis project Report for the employee breakdown. Business questions were answered .",
+    "skills": ["SQL", "PowerBI", "Data Cleaning", "Data Visualization"],
+    "demo": "https://www.example.com",
+    "source": "https://github.com/2342-2/HR-Dashboard-MySQL-PowerBI"
+  },
+  {
+    "title": "Disease Risk Prediction Tool",
+    "imageSrc": "projecty.png",
+    "description": "This is a project made to learn the latest languages by building an app.",
+    "skills": ["React", "Express", "Node", "Sass"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com",
+    "comingSoon": true
+  },
+  {
+    "title": "Movie Recommendation System",
+    "imageSrc": "MovieRecSystem.png",
+    "description": "This is a Content-Based Movie Recommendation System whereby user inputs a movie name and other similar suggested movies are Displayed.",
+    "skills": ["Python","pandas", "Google Colab","scikit-learn"],
+    "demo": "https://www.example.com",
+    "source": "https://github.com/2342-2/Movie-Recommendation-System"
+  },
+  {
+    "title": " AI-Powered Customer Support Chatbot (End-to-End)",
+    "imageSrc": "projecty.png",
+    "description": "An AI Chat Bot that is powered.",
+    "skills": ["PhP", "HTML", "CSS"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com",
+    "comingSoon": true
+  },
+  {
+    "title": "Data Pipeline for Social Media Sentiment Analysis",
+    "imageSrc": "projecty.png",
+    "description": "A Data Pipeline that.",
+    "skills": ["PhP", "HTML", "CSS"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com",
+    "comingSoon": true
+  },
+  {
+    "title": "PAMBUS",
+    "imageSrc": "projecty.png",
+    "description": "This is a Modern Bus Transportation Website system for a bus company known as PAMBUS.",
+    "skills": ["PhP", "HTML", "CSS"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  }
+]
+

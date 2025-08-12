@@ -1,0 +1,60 @@
+[
+  {
+    "title": "HTML",
+    "imageSrc": "html.png"
+  },
+  {
+    "title": "CSS",
+    "imageSrc": "css.png"
+  },
+  {
+    "title": "React",
+    "imageSrc": "react.png"
+  },
+  {
+    "title": "Node",
+    "imageSrc": "node.png"
+  },
+  {
+    "title": "Figma",
+    "imageSrc": "figma.png"
+  },
+
+  {
+    "title": "MySQL",
+    "imageSrc": "sql.png"
+  },
+
+  {
+    "title": "MongoDB",
+    "imageSrc": "mongodb.png"
+  },
+ {
+    "title": "Python",
+    "imageSrc": "python.png"
+  },
+  {
+    "title": "Jupyter Notebook",
+    "imageSrc": "jupyter.png"
+  },
+  {
+    "title": "JavaScript",
+    "imageSrc": "javaScript.png"
+  },
+  {
+    "title": "Power BI",
+    "imageSrc": "powerbi.png"
+  },
+{
+    "title": "BigQuery",
+    "imageSrc": "bigquery.png"
+  },
+{
+    "title": "Google Cloud Platform",
+    "imageSrc": "gcp.png"
+  },
+{
+    "title": "Looker",
+    "imageSrc": "looker.png"
+  }
+]

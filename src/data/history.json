@@ -1,0 +1,22 @@
+[
+  {
+    "role": "IT Technical Support Officer",
+    "organisation": "The Kenya Ministry Of Tourism and Wildlife",
+    "startDate": "8th July, 2024",
+    "endDate": "18th october 2024",
+    "experiences": ["Hardware and software managament (installation,configuration and Asset management) ",
+     "Network Troubleshooting issues with LAN wi-fi and Ethernet, Network printers and other device connectivity",
+    "Anti-virus and Malware protection, Data Backup and Recovery, End-User training "],
+    "imageSrc": "mot.png"
+  },
+  {
+    "role": "Data Analyst",
+    "organisation": "Part time",
+    "startDate": "January, 2025",
+    "endDate": "Present",
+    "experiences": ["Entry of Data into googlesheets", "Creating Data Pipelines and ETL processes","Data Cleaning and transformation","Creating Dashboards and reports"],
+    "imageSrc": "microsoft.png"
+  
+}
+
+]
