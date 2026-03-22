@@ -52,6 +52,20 @@ export const Education = () => {
             <span className={styles.date}>2024</span>
           </div>
         </div>
+
+         <div className={styles.item}>
+          <div className={styles.dot}></div>
+          <img
+            src={getImageUrl("kaggledc.png")}
+            alt="Kaggle data cleaning logo"
+            className={styles.icon}
+          />
+          <div className={styles.content}>
+            <h3>Kaggle Data Cleaning Certificate</h3>
+            <p className={styles.school}>Issued by Kaggle</p>
+            <span className={styles.date}>2024</span>
+          </div>
+        </div>
       </div>
     </section>
   );

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "George Ogutu",
+    "title": "IT Officer I",
+    "company": "Ministry of Wildlife and Tourism: state department for Tourism",  
+    "image": "recommendationIcon.png",
+    "text": "Akedi is a composed trainee and a team player.He learnt alot and was of great help while in our organization",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "name": "Mr Bwire",
+    "title": "Manager",
+    "company": "Pammi-Borderline safaris and fuel station",
+    "image": "recommendationIcon.png",
+    "text": "Working with Akedi was a pleasure. His AI expertise and ability to translate complex data into working solutions is outstanding. I recommend him for data Analytics tasks.",
+    "rating": 5
+  }
+]

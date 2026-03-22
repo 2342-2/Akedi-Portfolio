@@ -9,6 +9,7 @@
   z-index: 1;
   margin-left: 10%;
   margin-right: 10%;
+  animation: fadeInUp 0.8s ease-out;
 }
 
 .title {
@@ -72,8 +73,8 @@
 }
 
 .aboutItem p {
-  font-size: 1.0rem;
-  color: #444;
+  font-size: 0.8rem;
+  color: #bfd743;
 }
 
 @media screen and (max-width: 830px) {

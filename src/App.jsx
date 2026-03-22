@@ -6,21 +6,28 @@ import { Projects } from "./components/Projects/Projects";
 import { Experience } from "./components/Experience/Experience";
 import { Contact } from "./components/Contact/Contact";
 import { Education } from "./components/Education/Education";
+import { Recommendations } from "./components/Recommendations/Recommendations";
+import { Stats } from "./components/Stats/Stats";
+import { ThemeProvider } from "./context/ThemeContext";
 
 
 
 function App() { 
   return (
-    <div className={styles.App}>
-      <Navbar/>
-      <Hero/>
-      <About/>
-      <Experience/>
-      <Projects/>
-      <Education/>
-      <Contact/>
-      </div> 
-    );
+    <ThemeProvider>
+      <div className={styles.App}>
+        <Navbar/>
+        <Hero/>
+        <About/>
+        <Experience/>
+        <Stats/>
+        <Projects/>
+        <Recommendations/>
+        <Education/>
+        <Contact/>
+      </div>
+    </ThemeProvider>
+  );
   
 }
 

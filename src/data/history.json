@@ -1,4 +1,22 @@
 [
+   {
+    "role": "Data Analyst",
+    "organisation": "Independent Practice",
+    "startDate": "January, 2025",
+    "endDate": "Present",
+    "experiences": ["Entry of Data into googlesheets", "Creating Data Pipelines and ETL processes","Data Cleaning and transformation","Creating Dashboards and reports"],
+    "imageSrc": "microsoft.png"
+  
+},
+ {
+    "role": "Software Developer",
+    "organisation": "Independent Practice",
+    "startDate": "January, 2025",
+    "endDate": "Present",
+    "experiences": ["Advanced Petrol Station management system", "Color-search Application","Full-stack Development","Softwares developed for small business Organisations"],
+    "imageSrc": "microsoft.png"
+  
+},
   {
     "role": "IT Technical Support Officer",
     "organisation": "The Kenya Ministry Of Tourism and Wildlife",
@@ -8,15 +26,6 @@
      "Network Troubleshooting issues with LAN wi-fi and Ethernet, Network printers and other device connectivity",
     "Anti-virus and Malware protection, Data Backup and Recovery, End-User training "],
     "imageSrc": "mot.png"
-  },
-  {
-    "role": "Data Analyst",
-    "organisation": "Part time",
-    "startDate": "January, 2025",
-    "endDate": "Present",
-    "experiences": ["Entry of Data into googlesheets", "Creating Data Pipelines and ETL processes","Data Cleaning and transformation","Creating Dashboards and reports"],
-    "imageSrc": "microsoft.png"
-  
-}
+  }
 
 ]

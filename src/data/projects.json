@@ -7,13 +7,20 @@
     "demo": "https://sonny-akedi-2342.netlify.app/",
     "source": "https://www.github.com"
     },
-  
+     {
+    "title": "The Kenya Accidents Analysis Report",
+    "imageSrc": "accidents.png",
+    "description": "A Data Analysis Report on the road accidents in Kenya. Business questions were answered .",
+    "skills": ["Python", "PowerBI", "Power Query & DAX", "Data Cleaning & Data Visualization"],
+    "demo": "https://github.com/2342-2/Kenya-Road-Accidents-Report-2018/blob/main/Accidents%202016-checkpoint.ipynb",
+    "source": "https://github.com/2342-2/Kenya-Road-Accidents-Report-2018"
+  },
      {
     "title": "Human Resource Employee distribution ",
     "imageSrc": "page1.png",
     "description": "A Data Analysis project Report for the employee breakdown. Business questions were answered .",
     "skills": ["SQL", "PowerBI", "Data Cleaning", "Data Visualization"],
-    "demo": "https://www.example.com",
+    "demo": "https://github.com/2342-2/HR-Dashboard-MySQL-PowerBI/blob/main/HR%20Employee%20Report.pdf",
     "source": "https://github.com/2342-2/HR-Dashboard-MySQL-PowerBI"
   },
   {
@@ -58,6 +65,32 @@
     "skills": ["PhP", "HTML", "CSS"],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
-  }
+  },
+  {
+    "title": "Color-Colorants-search Application",
+    "imageSrc": "projecty.png",
+    "description": "This is a an application whereby the user searches for a color code or name and gets the feedback of all colorants used to impart that color.",
+    "skills": ["React", "Express", "prisma","Node", "Sass"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com",
+    "comingSoon": true
+  },
+  {
+    "title": "Esplendida Fashion E-commerce Websiite",
+    "imageSrc": "projecty.png",
+    "description": "This is an E-commerce website for Esplendida fashion.",
+    "skills": ["React", "Express", "Node", "Sass"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com",
+    "comingSoon": true
+  },
+   {
+    "title": "Advanced Petrol Station management System",
+    "imageSrc": "page1.png",
+    "description": "A fuel station management system for Borderline safaris. Business questions were answered .",
+    "skills": ["React.js", "PostgreSQL", "python flask", "Tailwind CSS"],
+    "demo": "https://www.example.com",
+    "source": "https://github.com/2342-2/HR-Dashboard-MySQL-PowerBI"
+   }
 ]
 

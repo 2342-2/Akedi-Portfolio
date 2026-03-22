@@ -1,0 +1,190 @@
+@import "../../vars.css";
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: bold;
+  text-align: center;
+  color: var(--color-text);
+  margin-bottom: 20px;
+}
+
+.recommendationCard {
+  width: 100%;
+  max-width: 700px;
+  background: var(--color-bg-secondary);
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--color-border, rgba(255, 255, 255, 0.1));
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stars {
+  display: flex;
+  gap: 5px;
+  font-size: 20px;
+}
+
+.star {
+  cursor: pointer;
+}
+
+.text {
+  font-size: 18px;
+  font-style: italic;
+  color: var(--color-text);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.author {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.authorInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.authorName {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.authorTitle {
+  font-size: 14px;
+  color: var(--color-accent);
+  margin: 0;
+}
+
+.authorCompany {
+  font-size: 13px;
+  color: var(--color-text-secondary, rgba(255, 255, 255, 0.7));
+  margin: 0;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  width: 100%;
+}
+
+.navButton {
+  background: var(--color-accent);
+  border: none;
+  color: white;
+  font-size: 24px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.navButton:hover {
+  background: var(--color-accent-hover, var(--color-accent));
+  transform: scale(1.1);
+}
+
+.navButton:active {
+  transform: scale(0.95);
+}
+
+.dots {
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.activeDot {
+  background: var(--color-accent);
+  width: 16px;
+  height: 16px;
+}
+
+.counter {
+  color: var(--color-text-secondary, rgba(255, 255, 255, 0.7));
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 40px 15px;
+    gap: 30px;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .recommendationCard {
+    padding: 25px;
+    min-height: 250px;
+  }
+
+  .text {
+    font-size: 16px;
+  }
+
+  .navButton {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .controls {
+    gap: 20px;
+  }
+}

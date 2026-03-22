@@ -10,6 +10,7 @@
   z-index: 1;
   margin-left: 10%;
   margin-right: 10%;
+  animation: fadeInUp 0.8s ease-out;
 }
 
 .content {
@@ -18,16 +19,17 @@
   align-items: flex-start;
   color: var(--color-text);
   z-index: 1;
+  animation: fadeInUp 1s ease-out 0.2s both;
 }
 
 .title {
-  font-size: 72px;
-  font-weight: 900;
+  font-size: 30px;
+  font-weight: 700;
   margin-bottom: 33px;
   font-family: var(--font-roboto);
   background: linear-gradient(
     90deg,
-    rgba(255, 255, 255, 1) 70%,
+    rgb(20, 159, 106) 70%,
     rgba(255, 255, 255, 0) 120%
   );
 
@@ -42,7 +44,7 @@
 .description {
   font-size: 1.2rem;       /* Slightly smaller text */
   line-height: 1.7;        /* Improve readability */
-  color: #444;             /* Softer color */
+  color: #8e5050;             /* Softer color */
   max-width: 700px;        /* Prevent overly long lines */
   text-align: justify;     /* Optional: Neat edge alignment */
   margin-top: 1rem;
@@ -59,6 +61,37 @@
   font-weight: 600;
   padding: 17px 26px;
   box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.imageContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.downloadBtn {
+  text-decoration: none;
+  background-color: var(--color-accent, #14a76c);
+  color: white;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 24px;
+  box-shadow: 0 4px 12px rgba(20, 159, 106, 0.3);
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.downloadBtn:hover {
+  background-color: #109d5f;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(20, 159, 106, 0.4);
+}
+
+.downloadBtn:active {
+  transform: translateY(0);
 }
 
 .heroImg {
@@ -89,6 +122,20 @@
   }
 }
 
+@keyframes cursorBlink {
+  0%, 50% {
+    border-color: transparent;
+  }
+  51%, 100% {
+    border-color: white;
+  }
+  
+}
+.blink {
+  border-right: 3px solid #fff;
+  padding: 5px;
+  animation: cursorBlink 1s steps(2, start) infinite;
+}
 .topBlur {
   position: absolute;
   width: 50vw;

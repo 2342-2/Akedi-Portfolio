@@ -1,5 +1,6 @@
+:root[data-theme="dark"],
 :root {
-    /*colours */
+    /*colours - Dark Theme */
     --color-text: #fff;
     --color-primary: #576cbc;
     --color-secondary: #19376d;
@@ -8,4 +9,13 @@
 
     /*fonts */
     --font-robot: "Roboto";
+}
+
+:root[data-theme="light"] {
+    /*colours - Light Theme */
+    --color-text: #1a1a1a;
+    --color-primary: #4a5fa5;
+    --color-secondary: #7ba3d0;
+    --color-dark: #2c3e50;
+    --color-bg: #f5f7fa;
 }

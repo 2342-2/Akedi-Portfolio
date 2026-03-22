@@ -5,6 +5,7 @@
   color: var(--color-text);
   margin-left: 10%;
   margin-right: 10%;
+  animation: fadeInUp 0.8s ease-out;
 }
 
 .title {
@@ -23,4 +24,19 @@
   justify-content: center;
   gap: 15px;
   width: 100%;
+  background: linear-gradient(180deg, #576cbc 0%, #132a53 100%);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 20px 30px rgba(4, 21, 45, 0.5);
 }
+
+.projects > * {
+  animation: fadeInUp 0.6s ease-out both;
+}
+
+.projects > *:nth-child(1) { animation-delay: 0.1s; }
+.projects > *:nth-child(2) { animation-delay: 0.2s; }
+.projects > *:nth-child(3) { animation-delay: 0.3s; }
+.projects > *:nth-child(4) { animation-delay: 0.4s; }
+.projects > *:nth-child(5) { animation-delay: 0.5s; }
+.projects > *:nth-child(n+6) { animation-delay: 0.6s; }
